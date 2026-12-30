@@ -163,10 +163,3 @@ Upon completion, `train_evaluate.py` automatically exports structured, publicati
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-<div align="center">
-  <sub>Built with precision for Predictive Maintenance & Aerospace Deep Learning Research.</sub>
-</div>
